@@ -18,25 +18,25 @@
 
   window.SHOP_CONFIG = {
     // ---- Identity ----
-    shopName: 'Ethnic Grace',
-    tagline: 'Everyday style, delivered island-wide',
+    shopName: 'AERON PERFUMES SRILANKA',
+    tagline: 'Luxury Inspired Fragrances • 24 Hour Service',
     logoUrl: 'logo.jpeg',              // empty = circle with the first letter of shopName
-    themeColor: '#0f766e',    // hex colour; text colour adjusts automatically
+    themeColor: '#B89352',    // hex colour; text colour adjusts automatically
 
     // ---- Money and orders ----
     currency: 'LKR',
-    whatsappNumber: '94751155107', // CHANGE THIS: digits only, with country code
+    whatsappNumber: '94760656880', // CHANGE THIS: digits only, with country code
 
     // ---- Visit us ----
-    address: 'Wattala, Colombo , Sri Lanka',
+  //  address: 'Wattala, Colombo , Sri Lanka',
   //  googleMapsLink: 'https://maps.google.com/?q=Galle+Road+Colombo+03',
-    openingHours: 'Mon - Sun: 9.00 AM - 7.00 PM',
+    openingHours: '24 hour service',
 
     // ---- Social (leave '' to hide) ----
     socialLinks: {
-      instagram: 'https://www.instagram.com/velmora.byaflah?fqnt=anU3dm53a3U0b24y',
-      facebook: 'https://www.facebook.com/share/1GbyLeMsx6/',
-      tiktok: ''
+      instagram: 'https://www.instagram.com/aeron_.perfumes?cnvx=bGRvMTh4Ym4zcml1',
+    //  facebook: 'https://www.facebook.com/share/1GbyLeMsx6/',
+    //  tiktok: ''
     },
     hashtags: '#SriLanka #ShopLocal',
 
@@ -44,8 +44,8 @@
     defaultCategories: ['Best Sales', 'Offers', "Women's", "Men's"],
 
     // ---- Supabase (leave empty to run in demo mode) ----
-    supabaseUrl: 'https://eroecwasstnwdbmjeniq.supabase.co',      // e.g. https://abcdxyz.supabase.co
-    supabaseAnonKey: 'sb_publishable__d0mdu9Ij_cPEGIs2LRDKg_g9zZfqLK',  // the "publishable" key (sb_publishable_...) or legacy anon key.
+    supabaseUrl: 'https://cdkelesjndvscijdmved.supabase.co',      // e.g. https://abcdxyz.supabase.co
+    supabaseAnonKey: 'sb_publishable_iIz-JMAB-2WBBiMgz7nI8Q_O4Oi3kLC',  // the "publishable" key (sb_publishable_...) or legacy anon key.
                           // NEVER put a secret or service_role key here.
 
     // ---- Sample products (shown until Supabase is connected, or if it is unreachable) ----
